@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Se.Tujuan Coffee & Eatery Bekasi</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{box-sizing:border-box}
+
+body{
+margin:0;
+font-family:'Poppins',sans-serif;
+background:linear-gradient(135deg,#fff7f0,#f5e6d8,#e8d2c0,#f3ede7);
+color:#333;
+}
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+background:linear-gradient(90deg,#ffffffcc,#f3e2d3cc);
+backdrop-filter:blur(8px);
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:16px 60px;
+z-index:1000;
+box-shadow:0 10px 25px rgba(0,0,0,0.08)
+}
+
+nav h2{
+margin:0;
+font-family:'Playfair Display',serif;
+color:#6b4a34;
+}
+
+nav a{
+text-decoration:none;
+margin-left:28px;
+color:#444;
+font-size:14px;
+font-weight:500
+}
+
+nav a:hover{color:#b1774e}
+
+header{
+background:url('https://images.unsplash.com/photo-1509042239860-f550ce710b93') center/cover no-repeat;
+height:95vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+position:relative;
+color:white
+}
+
+header::after{
+content:"";
+position:absolute;
+inset:0;
+background:linear-gradient(180deg,rgba(0,0,0,0.65),rgba(0,0,0,0.45));
+}
+
+.hero{
+position:relative;
+z-index:2;
+max-width:720px
+}
+
+.hero h1{
+font-family:'Playfair Display',serif;
+font-size:60px;
+margin-bottom:12px
+}
+
+.hero p{
+font-size:18px;
+margin-bottom:30px;
+opacity:0.95
+}
+
+button{
+background:linear-gradient(135deg,#c89b6d,#9c6a45,#7c4e2e);
+border:none;
+color:white;
+padding:15px 34px;
+border-radius:40px;
+font-size:15px;
+cursor:pointer;
+box-shadow:0 12px 25px rgba(0,0,0,0.35)
+}
+
+section{
+padding:110px 20px;
+max-width:1200px;
+margin:auto
+}
+
+h2{
+text-align:center;
+font-family:'Playfair Display',serif;
+font-size:36px;
+margin-bottom:50px;
+color:#6b4a34
+}
+
+.about-box{
+background:linear-gradient(135deg,#ffffff,#f7efe7,#f3e6da);
+padding:45px;
+border-radius:18px;
+box-shadow:0 15px 35px rgba(0,0,0,0.08);
+text-align:center
+}
+
+.stats{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+gap:25px;
+margin-top:40px
+}
+
+.stat{
+background:linear-gradient(135deg,#fff,#f5ebe2);
+padding:25px;
+border-radius:16px;
+text-align:center;
+box-shadow:0 10px 25px rgba(0,0,0,0.08)
+}
+
+.stat h3{margin:0;font-size:28px;color:#b1774e}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px
+}
+
+.card{
+background:linear-gradient(145deg,#ffffff,#f4ebe3);
+padding:30px;
+border-radius:18px;
+text-align:center;
+box-shadow:0 15px 30px rgba(0,0,0,0.08);
+transition:0.3s
+}
+
+.card:hover{transform:translateY(-6px)}
+
+.menu-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px
+}
+
+.menu-item{
+background:linear-gradient(135deg,#ffffff,#f3e7dc);
+padding:22px;
+border-radius:16px;
+box-shadow:0 12px 25px rgba(0,0,0,0.08);
+border-top:5px solid #c89b6d
+}
+
+.menu-item h4{margin:0 0 6px;color:#6b4a34}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:20px
+}
+
+.gallery img{
+width:100%;
+height:230px;
+object-fit:cover;
+border-radius:16px;
+box-shadow:0 12px 25px rgba(0,0,0,0.18)
+}
+
+.testimonials{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:25px
+}
+
+.testimonial{
+background:linear-gradient(135deg,#ffffff,#f6eee6);
+padding:28px;
+border-radius:18px;
+box-shadow:0 12px 25px rgba(0,0,0,0.08)
+}
+
+.testimonial p{font-style:italic}
+
+.features{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px
+}
+
+.feature{
+background:linear-gradient(135deg,#fff,#f3e6da);
+padding:25px;
+border-radius:18px;
+box-shadow:0 10px 25px rgba(0,0,0,0.08);
+text-align:center
+}
+
+.location{
+background:linear-gradient(135deg,#ffffff,#f4ebe3,#efe2d6);
+padding:40px;
+border-radius:20px;
+box-shadow:0 15px 35px rgba(0,0,0,0.1);
+text-align:center
+}
+
+iframe{
+width:100%;
+border:0;
+border-radius:14px;
+margin-top:25px
+}
+
+footer{
+background:linear-gradient(135deg,#3b2a21,#2a1c15,#4a3427);
+color:white;
+text-align:center;
+padding:45px;
+margin-top:80px
+}
+
+.whatsapp{
+position:fixed;
+bottom:25px;
+right:25px;
+background:#25D366;
+color:white;
+padding:16px 22px;
+border-radius:50px;
+font-weight:600;
+box-shadow:0 10px 25px rgba(0,0,0,0.35);
+text-decoration:none
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<h2>Se.Tujuan</h2>
+<div>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#menu">Menu</a>
+<a href="#gallery">Gallery</a>
+<a href="#reviews">Reviews</a>
+<a href="#location">Location</a>
+</div>
+</nav>
+
+<header>
+<div class="hero">
+<h1>Se.Tujuan Coffee & Eatery</h1>
+<p>Where Good Coffee Meets Cozy Moments in Bekasi</p>
+<button onclick="document.getElementById('menu').scrollIntoView()">Explore Our Menu</button>
+</div>
+</header>
+
+<section id="about">
+<h2>About Our Cafe</h2>
+<div class="about-box">
+<p>
+Se.Tujuan Coffee & Eatery adalah cafe yang menghadirkan pengalaman ngopi yang nyaman dengan suasana hangat dan interior minimalis yang aesthetic. Tempat ini selalu ramai pengunjung karena cocok untuk nongkrong, bekerja dengan laptop, maupun berkumpul bersama teman.
+</p>
+<p>
+Dengan pelayanan yang ramah serta kopi berkualitas, Se.Tujuan Coffee menjadi salah satu tempat favorit pecinta kopi di Bekasi.
+</p>
+
+<div class="stats">
+<div class="stat"><h3>4.8⭐</h3><p>Google Rating</p></div>
+<div class="stat"><h3>1800+</h3><p>Customer Reviews</p></div>
+<div class="stat"><h3>25K+</h3><p>Cups of Coffee Served</p></div>
+<div class="stat"><h3>5+ Years</h3><p>Serving Customers</p></div>
+</div>
+</div>
+</section>
+
+<section id="services">
+<h2>Our Services</h2>
+<div class="cards">
+<div class="card">☕ Dine In Experience</div>
+<div class="card">🥡 Takeaway Orders</div>
+<div class="card">🛵 Delivery Service</div>
+<div class="card">📶 Free High Speed WiFi</div>
+</div>
+</section>
+
+<section>
+<h2>Why Customers Love Us</h2>
+<div class="features">
+<div class="feature">Cozy & aesthetic interior</div>
+<div class="feature">Many Instagramable spots</div>
+<div class="feature">Comfortable air conditioned room</div>
+<div class="feature">Perfect place for work & hangout</div>
+</div>
+</section>
+
+<section id="menu">
+<h2>Popular Menu</h2>
+<div class="menu-grid">
+<div class="menu-item"><h4>Cappuccino</h4><p>Rp 25.000</p></div>
+<div class="menu-item"><h4>Cafe Latte</h4><p>Rp 27.000</p></div>
+<div class="menu-item"><h4>Americano</h4><p>Rp 23.000</p></div>
+<div class="menu-item"><h4>Matcha Latte</h4><p>Rp 28.000</p></div>
+<div class="menu-item"><h4>Croissant</h4><p>Rp 20.000</p></div>
+<div class="menu-item"><h4>Chicken Sandwich</h4><p>Rp 35.000</p></div>
+</div>
+</section>
+
+<section id="gallery">
+<h2>Cafe Gallery</h2>
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1559925393-8be0ec4767c8">
+<img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085">
+<img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb">
+<img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814">
+</div>
+</section>
+
+<section id="reviews">
+<h2>Customer Reviews</h2>
+<div class="testimonials">
+<div class="testimonial">
+<p>"Tempatnya selalu ramai pengunjung karena memang senyaman itu. Interiornya aesthetic dan bikin betah nongkrong lama."</p>
+<strong>⭐ 5.0</strong>
+</div>
+
+<div class="testimonial">
+<p>"Kopinya mantap dan tidak terlalu manis. Pelayanan juga cepat dan ramah."</p>
+<strong>⭐ 4.8</strong>
+</div>
+
+<div class="testimonial">
+<p>"Banyak spot Instagramable dan cocok untuk kerja atau ngobrol santai."</p>
+<strong>⭐ 4.9</strong>
+</div>
+</div>
+</section>
+
+<section id="location">
+<h2>Visit Our Cafe</h2>
+<div class="location">
+<p>
+Jl. Parpostel, Kp Jl. Kebantenan No.15<br>
+RT.001/RW.012, Jatiasih<br>
+Bekasi, West Java
+</p>
+
+<p><b>Open Daily</b> • Until 02.00 AM</p>
+<p><b>Price Range</b> Rp 25.000 – Rp 50.000</p>
+
+<iframe src="https://maps.google.com/maps?q=bekasi&t=&z=13&ie=UTF8&iwloc=&output=embed" height="300"></iframe>
+</div>
+</section>
+
+<section id="instagram">
+<h2>Follow Our Instagram</h2>
+<div class="about-box">
+<p>
+Stay updated with our newest coffee creations, cozy moments from our cafe, and daily vibes at Se.Tujuan Coffee & Eatery.
+</p>
+
+<p style="font-size:18px;font-weight:600;margin-top:10px">
+📸 Instagram: <a href="https://instagram.com/kopi.setujuan" target="_blank" style="color:#b1774e;text-decoration:none">@Kopi Se.tujuan</a>
+</p>
+
+<p>
+See our latest menu, customer photos, and cafe atmosphere directly from our Instagram page.
+</p>
+</div>
+</section>
+
+<footer>
+<p>© 2026 Se.Tujuan Coffee & Eatery Bekasi</p>
+<p>Follow us on Instagram • @Kopi Se.tujuan</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/6285282080233">Chat WhatsApp</a>
+
+</body>
+</html>
